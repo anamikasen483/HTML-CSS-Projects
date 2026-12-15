@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport">
+        <link rel="stylesheet" href="styles.css"></head>
+   <title>BIO DATA</title> </head>
+   
+   <body>
+    <h1>BIO DATA</h1>
+    <p>please fill out this form with the required inormation</p>
+    <main>
+        <form method="post">
+            <section role="region" aria-labelledby="personal inormation">
+                <h2 id="personal inormation">personal information</h2>
+                <div class="photo-box" onclick="document.getElementById('photoInput').click()">
+                    <div class="upload-icon">📷</div>
+                    <div class="upload-text">click to upload</div>
+                    <div class="dimensions">35mm × 45mm <br> (Standard passport size)</div> 
+                    </div>
+                
+                <div class="information">
+                    <label for="name">name:</label>
+                    <input type="text" name="name" id="name">
+                </div>
+                <div class="information">
+                    <label for="father's name">father's name:</label>
+                 <input type="text" name="name" id="name">   
+                </div>
+                <div class="information">
+                    <label for="mother's name">mother's name:</label>
+                 <input type="text" name="name" id="name">   
+                </div>
+                <div class="information">
+                    <label for="birth-date">date of birth:</label>
+                    <input type="date" name="birth-date" id="birth-date">
+                </div>
+                <fieldset>
+ <legend>gender:</legend>
+ <label for="male" ><input id="male" type="radio" name="male" class="inline">male</label>          
+    <label for="female" ><input id="female" type="radio" name="female" class="inline">female</label>   
+     </fieldset>  
+     <fieldset>
+ <legend>nationality:</legend>
+ <label for="indian" ><input id="indian" type="radio" name="indian" class="inline">indian</label>          
+    <label for="other" ><input id="other" type="radio" name="other" class="inline">other</label> 
+     </fieldset> 
+     <fieldset>
+        <legend>marital status:</legend>
+ <label for="married" ><input id="married" type="radio" name="married" class="inline">married</label>          
+    <label for="unmarried" ><input id="unmarried" type="radio" name="unmarried" class="inline">unmarried</label> 
+      </fieldset>
+      <fieldset>
+        <label for="referrer">languages known<select id="referrer" name="referrer">
+            <option value="">(slect option)</option>
+            <option value="1">english</option>
+            <option value="2">hindi</option>
+            <option value="3">bengali</option>
+            <option value="4">others</option>
+        </select> </label> 
+      </fieldset>         
+            </section>
+<section role="region" aria-labelledby="personal inormation">
+    <h2 id="contact information">contact information</h2>
+    <div class="information">
+        <label for="address">address:</label>
+        <input id="address" type="text" name="address">
+    </div>
+    <div class="information">
+        <label for="mobile">mobile:</label>
+        <input id="mobile" type="number" name="mobile">
+    </div>
+    <div class="information">
+        <label for="email">email:</label>
+        <input id="email" type="email" name="email">
+    </div>
+</section>
+<section>
+    <h2 id="educational quaification">educational quaification</h2>
+    <table border="1">
+        <thead>
+            <tr>
+            <th>examination</th>
+            <th>board</th>
+            <th>year of passing</th>
+            <th>percentage</th>
+            </tr>
+        </thead>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+         </table>
+</section>
+        </form>
+        <button type="submit">submit</button>
+    </main>
+   </body>
+</html>
